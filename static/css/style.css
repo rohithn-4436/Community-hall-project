@@ -10,18 +10,19 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background: #f8fafc;
-    color: #1e293b;
+    background: #f8fbfd;
+    color: #2a3c58;
     line-height: 1.6;
 }
 
 .site-header {
+        
     min-height: 75px;
     padding: 15px 7%;
-    background: #172554;
+    background: #4565ce;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     gap: 20px;
     position: sticky;
     top: 0;
