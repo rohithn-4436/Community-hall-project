@@ -43,3 +43,12 @@ https://community-hall-project.onrender.com
 
 ### Homepage
 ![Homepage](homepage.png)
+
+### Booking Form
+![Booking Form](booking_form.png)
+
+### Availability Page
+![Availability](availability.png)
+
+### Admin Dashboard
+![Admin Dashboard](admin.png)
