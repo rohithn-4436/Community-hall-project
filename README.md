@@ -4,6 +4,15 @@ A web-based application for managing community hall bookings, availability, main
 
 ## Features
 
+- Online hall booking
+- Hall availability checking
+- Booking status tracking
+- Admin dashboard
+- Booking approval and rejection
+- SQLite database
+- Responsive web design
+- Booking analytics
+
 ### Customer
 - Book community halls
 - Check hall availability
