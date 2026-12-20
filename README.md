@@ -1,0 +1,36 @@
+# Community Hall Management System
+
+A web-based application for managing community hall bookings, availability, maintenance and administrative reports.
+
+## Features
+
+### Customer
+- Book community halls
+- Check hall availability
+- Track booking status
+- Prevent overlapping bookings
+
+### Admin
+- Secure admin login
+- Approve or reject bookings
+- Schedule hall maintenance
+- View booking analytics
+- Download CSV reports
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- Python
+- Flask
+- SQLite
+- Chart.js
+
+## Deployment
+Hosted on Render.
+
+## Developers
+Prajwal Gowda B
+Reddappa K
+Rohit R
+Rohith N
