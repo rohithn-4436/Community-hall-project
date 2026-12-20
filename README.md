@@ -42,4 +42,4 @@ https://community-hall-project.onrender.com
 ## Screenshots
 
 ### Homepage
-![Homepage](Screenshot 2026-12-20 085817.png)
+![Homepage](homepage.png)
