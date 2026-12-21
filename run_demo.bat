@@ -27,9 +27,6 @@ if not exist ".venv\Scripts\python.exe" (
     )
 )
 
-set ADMIN_USERNAME=admin
-set ADMIN_PASSWORD=HallAdmin@2026
-set SECRET_KEY=college-demo-secret-key
 
 echo.
 echo Starting Community Hall website...
