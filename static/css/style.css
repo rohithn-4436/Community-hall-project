@@ -3,7 +3,9 @@
     margin: 0;
     padding: 0;
 }
-
+.wh{
+    text: white;
+}
 html {
     scroll-behavior: smooth;
 }
